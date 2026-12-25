@@ -440,3 +440,22 @@
   margin-top: 0.7em;
   margin-bottom: 0.3em;
 }
+
+/* 侧栏紧凑化：保留头像、作者、统计、公告、分类全部信息且一屏可见 */
+.labor-author-card, .labor-notice-card, .labor-cat-card {
+  padding: 0.78rem 0.95rem 0.7rem;
+  margin-bottom: 0.68rem;
+}
+.labor-author-card img.avatar {
+  width: 74px;
+  height: 74px;
+  margin-bottom: 0.4rem;
+}
+.labor-author-name { font-size: 1.12rem; margin-bottom: 0.2rem; }
+.labor-author-intro { font-size: 0.79rem; line-height: 1.42; margin-bottom: 0.55rem; }
+.labor-author-stats { padding-top: 0.45rem; }
+.labor-author-stats .stat .n { font-size: 1.02rem; }
+.labor-author-stats .stat .t { font-size: 0.75rem; }
+.labor-notice-card h6, .labor-cat-card h6 { margin-bottom: 0.3rem; }
+.labor-notice-card p { font-size: 0.8rem; line-height: 1.45; }
+.labor-cat-card li { font-size: 0.82rem; padding: 2px 0; }
