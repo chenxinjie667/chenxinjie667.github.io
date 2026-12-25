@@ -1,0 +1,442 @@
+/* 翁敦楠劳动纪实博客 - Fluid 自定义样式 */
+#navbar,
+#navbar.top-nav-collapse,
+#navbar.navbar-col-show {
+  background-color: #163c3a !important;
+  background: #163c3a !important;
+  padding-top: 10px !important;
+  padding-bottom: 10px !important;
+}
+#banner .banner-text .h2 {
+  font-size: 2.25rem;
+  font-weight: 600;
+  letter-spacing: 0.03em;
+}
+.home-banner-title {
+  font-size: 2.7rem;
+  font-weight: 800;
+  color: #ffffff;
+  letter-spacing: 0.06em;
+  margin-bottom: 0.55rem;
+  text-shadow: 0 2px 12px rgba(0, 0, 0, 0.28);
+}
+.post-meta {
+  font-size: 0.95rem;
+}
+#seo-header {
+  display: none !important;
+}
+
+/* 首页卡片与右侧作者栏 */
+#board.labor-home-board {
+  background: transparent !important;
+  box-shadow: none !important;
+  -webkit-box-shadow: none !important;
+  margin-top: -2.6rem;
+  padding: 0.7rem 0 1.6rem 0;
+}
+.labor-home-layout {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: flex-start;
+  margin-left: -0.75rem;
+  margin-right: -0.75rem;
+}
+.labor-home-main {
+  flex: 0 0 72%;
+  max-width: 72%;
+  padding: 0 0.75rem;
+}
+.labor-home-aside {
+  flex: 0 0 28%;
+  max-width: 28%;
+  padding: 0 0.75rem;
+}
+.labor-home-main .index-card {
+  background: #ffffff;
+  border-radius: 12px;
+  border: 1px solid rgba(22, 60, 58, 0.08);
+  box-shadow: 0 3px 12px rgba(22, 60, 58, 0.07);
+  margin-bottom: 0.85rem !important;
+  margin-left: 0 !important;
+  margin-right: 0 !important;
+  padding: 0.8rem 1.05rem !important;
+  width: 100% !important;
+  display: flex !important;
+  flex-direction: row !important;
+  flex-wrap: nowrap !important;
+  align-items: center !important;
+}
+.labor-home-main .index-img {
+  display: block !important;
+  flex: 0 0 160px !important;
+  width: 160px !important;
+  min-width: 160px !important;
+  max-width: 160px !important;
+  padding: 0 !important;
+  margin: 0 0.95rem 0 0 !important;
+}
+.labor-home-main .index-img a {
+  display: block !important;
+}
+.labor-home-main .index-img img {
+  display: block !important;
+  width: 160px !important;
+  height: 100px !important;
+  border-radius: 8px !important;
+  object-fit: cover !important;
+}
+.labor-home-main .index-info {
+  display: block !important;
+  flex: 1 1 0 !important;
+  width: 0 !important;
+  min-width: 0 !important;
+  max-width: none !important;
+  padding: 0 !important;
+  margin: 0 !important;
+}
+.labor-home-main .index-header {
+  font-size: 1.24rem !important;
+  line-height: 1.35 !important;
+  white-space: normal !important;
+  margin-bottom: 0.3rem !important;
+}
+.labor-home-main .index-header a {
+  color: #1f3635 !important;
+  text-decoration: none;
+}
+.labor-home-main .index-excerpt {
+  height: auto !important;
+  margin: 0.2rem 0 0.45rem 0 !important;
+  font-size: 0.86rem !important;
+  line-height: 1.35rem !important;
+  display: block !important;
+}
+.labor-home-main .index-excerpt > div {
+  line-height: 1.35rem !important;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+.labor-home-main .index-btm {
+  font-size: 0.8rem !important;
+  display: flex !important;
+  flex-wrap: wrap !important;
+  align-items: center;
+  margin-top: 0 !important;
+  margin-bottom: 0 !important;
+}
+.labor-home-main .index-btm .post-meta {
+  margin-right: 0.7rem !important;
+  margin-bottom: 0 !important;
+}
+
+.labor-author-card,
+.labor-notice-card,
+.labor-cat-card {
+  background: #ffffff;
+  border-radius: 12px;
+  border: 1px solid rgba(22, 60, 58, 0.08);
+  box-shadow: 0 3px 12px rgba(22, 60, 58, 0.07);
+  padding: 1.15rem 1.05rem 0.95rem;
+  margin-bottom: 0.85rem;
+}
+.labor-author-card {
+  text-align: center;
+}
+.labor-author-card img.avatar {
+  width: 88px;
+  height: 88px;
+  border-radius: 50%;
+  object-fit: cover;
+  margin-bottom: 0.6rem;
+  display: inline-block;
+}
+.labor-author-name {
+  font-size: 1.2rem;
+  font-weight: 700;
+  color: #1f3635;
+  margin-bottom: 0.3rem;
+}
+.labor-author-intro {
+  font-size: 0.82rem;
+  color: #718096;
+  line-height: 1.5;
+  margin-bottom: 0.8rem;
+}
+.labor-author-stats {
+  display: flex;
+  border-top: 1px solid #edf2f7;
+  padding-top: 0.65rem;
+}
+.labor-author-stats .stat {
+  flex: 1;
+  text-align: center;
+  text-decoration: none !important;
+  color: #4a5568 !important;
+}
+.labor-author-stats .stat .n {
+  display: block;
+  font-size: 1.1rem;
+  font-weight: 700;
+  color: #163c3a;
+}
+.labor-author-stats .stat .t {
+  display: block;
+  font-size: 0.78rem;
+  color: #718096;
+}
+.labor-notice-card h6,
+.labor-cat-card h6 {
+  font-weight: 700;
+  color: #163c3a;
+  font-size: 0.95rem;
+  margin-bottom: 0.4rem;
+}
+.labor-notice-card p {
+  margin: 0;
+  font-size: 0.83rem;
+  color: #5b6b73;
+  line-height: 1.5;
+}
+.labor-cat-card ul {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+.labor-cat-card li {
+  font-size: 0.86rem;
+  padding: 3px 0;
+  display: flex;
+  justify-content: space-between;
+}
+.labor-cat-card li a {
+  color: #3b5563 !important;
+  text-decoration: none !important;
+}
+.labor-cat-card li span {
+  color: #718096;
+}
+
+/* 文章页右侧作者小卡片 */
+.labor-side-author {
+  margin: 1.5rem 0.8rem 0 0.4rem;
+  background: #ffffff;
+  border-radius: 10px;
+  padding: 0.9rem 0.5rem;
+  text-align: center;
+  box-shadow: 0 2px 10px rgba(0, 0, 0, 0.06);
+}
+.labor-side-author img {
+  width: 64px;
+  height: 64px;
+  border-radius: 50%;
+  margin-bottom: 0.4rem;
+}
+.labor-side-author .nm {
+  font-weight: 700;
+  font-size: 0.98rem;
+  color: #1f3635;
+}
+.labor-side-author .in {
+  font-size: 0.75rem;
+  color: #718096;
+  line-height: 1.4;
+  margin-top: 0.2rem;
+}
+
+/* 文章正文与元信息条 */
+.post-content {
+  padding-left: 7% !important;
+  padding-right: 7% !important;
+}
+.post-info-bar {
+  background: #f0f7f6;
+  border-left: 4px solid #2c7a7b;
+  border-radius: 6px;
+  padding: 10px 16px;
+  margin-bottom: 1.35rem;
+  font-size: 0.92rem;
+  color: #2d4a49;
+  line-height: 1.6;
+}
+.post-info-bar > span {
+  display: inline-block;
+  margin-right: 18px;
+  white-space: nowrap;
+}
+.post-info-bar strong {
+  color: #163c3a;
+}
+.post-info-bar a {
+  color: #2c7a7b !important;
+  text-decoration: none !important;
+}
+.post-metas a {
+  color: #2c7a7b !important;
+}
+.markdown-body {
+  font-size: 16px;
+  line-height: 1.85;
+  color: #2c3e50;
+}
+.markdown-body h2 {
+  font-size: 1.36rem;
+  font-weight: 700;
+  color: #163c3a;
+  margin-top: 1.45em;
+  margin-bottom: 0.6em;
+  padding-bottom: 0.28em;
+  border-bottom: 1px solid #e2eceb;
+}
+.markdown-body h3 {
+  font-size: 1.12rem;
+  font-weight: 700;
+  color: #163c3a;
+  margin-top: 1.1em;
+  margin-bottom: 0.45em;
+}
+.markdown-body p {
+  margin-bottom: 0.85em;
+  text-align: justify;
+}
+.markdown-body table {
+  display: table !important;
+  width: 100% !important;
+  overflow: visible !important;
+  border-collapse: collapse !important;
+  margin: 0.7rem 0 1rem !important;
+  font-size: 0.9rem !important;
+}
+.markdown-body table th {
+  background: #edf5f4 !important;
+  color: #163c3a !important;
+  font-weight: 700 !important;
+  border: 1px solid #cfdedc !important;
+  padding: 5px 8px !important;
+  vertical-align: middle !important;
+}
+.markdown-body table td {
+  border: 1px solid #dce8e6 !important;
+  vertical-align: middle !important;
+  background-color: transparent !important;
+}
+.markdown-body .dl-links a {
+  font-weight: 600;
+  margin-right: 14px;
+}
+
+/* 6步汇总表列宽 */
+.markdown-body table.compact-table {
+  table-layout: fixed;
+  font-size: 13px !important;
+}
+.markdown-body table.compact-table th,
+.markdown-body table.compact-table td {
+  padding: 5px 8px !important;
+  line-height: 1.45 !important;
+}
+.markdown-body table.compact-table th:nth-child(1) { width: 17%; }
+.markdown-body table.compact-table th:nth-child(2) { width: 49%; }
+.markdown-body table.compact-table th:nth-child(3) { width: 14%; text-align: center; }
+.markdown-body table.compact-table th:nth-child(4) { width: 20%; }
+.markdown-body table.compact-table td:nth-child(3) { text-align: center; font-weight: 600; }
+
+/* 50 行样例表格样式：铺满整栏、完整清晰 */
+.markdown-body .sample-table-wrap {
+  width: 100%;
+  overflow: visible !important;
+  margin: 0.4rem 0 0.8rem;
+}
+.markdown-body table.sample-table {
+  display: table !important;
+  width: 100% !important;
+  border-collapse: collapse !important;
+  margin: 0 !important;
+  font-size: 13px !important;
+  line-height: 1.25 !important;
+  font-variant-numeric: tabular-nums;
+  table-layout: fixed;
+}
+.markdown-body table.sample-table th {
+  background: #edf5f4 !important;
+  color: #163c3a !important;
+  border: 1px solid #c9dad8 !important;
+  padding: 4px 4px !important;
+  text-align: center !important;
+  white-space: nowrap !important;
+  font-weight: 700 !important;
+  line-height: 1.25 !important;
+}
+.markdown-body table.sample-table td {
+  border: 1px solid #e1ecea !important;
+  padding: 2px 4px !important;
+  text-align: center !important;
+  white-space: pre !important;
+  color: #2d3e50 !important;
+  line-height: 1.25 !important;
+}
+.markdown-body table.sample-table tbody tr:nth-child(even) td {
+  background-color: #f7fbfa !important;
+}
+.markdown-body table.sample-table tbody tr:nth-child(odd) td {
+  background-color: #ffffff !important;
+}
+/* raw table 11 columns: 序号5 类别10 行政区11 点评数8 口味7 环境7 服务7 人均消费10 城市8 Lng14 Lat13 =100 */
+#raw50-table th:nth-child(1) { width: 5%; }
+#raw50-table th:nth-child(2) { width: 10%; }
+#raw50-table th:nth-child(3) { width: 11%; }
+#raw50-table th:nth-child(4) { width: 8%; }
+#raw50-table th:nth-child(5),
+#raw50-table th:nth-child(6),
+#raw50-table th:nth-child(7) { width: 7%; }
+#raw50-table th:nth-child(8) { width: 10%; }
+#raw50-table th:nth-child(9) { width: 8%; }
+#raw50-table th:nth-child(10) { width: 14%; }
+#raw50-table th:nth-child(11) { width: 13%; }
+/* clean table 10 columns */
+#clean50-table th:nth-child(1) { width: 6%; }
+#clean50-table th:nth-child(2) { width: 12%; }
+#clean50-table th:nth-child(3) { width: 12%; }
+#clean50-table th:nth-child(4) { width: 9%; }
+#clean50-table th:nth-child(5),
+#clean50-table th:nth-child(6),
+#clean50-table th:nth-child(7) { width: 8%; }
+#clean50-table th:nth-child(8) { width: 11%; }
+#clean50-table th:nth-child(9) { width: 16%; }
+#clean50-table th:nth-child(10) { width: 16%; }
+.markdown-body table.sample-table td.idx {
+  color: #6b7f7e !important;
+  font-size: 12px !important;
+}
+
+/* Python 长文页加宽正文 */
+.labor-wide-post main > .container-fluid > .row > .col-lg-8 {
+  flex: 0 0 78% !important;
+  max-width: 78% !important;
+}
+.labor-wide-post main > .container-fluid > .row > .side-col {
+  flex: 0 0 11% !important;
+  max-width: 11% !important;
+}
+.labor-wide-post .labor-side-author {
+  display: none;
+}
+.labor-wide-post .post-content {
+  padding-left: 4% !important;
+  padding-right: 4% !important;
+}
+.labor-wide-post .markdown-body {
+  line-height: 1.72;
+}
+.labor-wide-post .markdown-body p {
+  margin-bottom: 0.65em;
+}
+.labor-wide-post .markdown-body h2 {
+  margin-top: 1em;
+  margin-bottom: 0.4em;
+}
+.labor-wide-post .markdown-body h3 {
+  margin-top: 0.7em;
+  margin-bottom: 0.3em;
+}
