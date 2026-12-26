@@ -459,32 +459,3 @@
 .labor-notice-card h6, .labor-cat-card h6 { margin-bottom: 0.3rem; }
 .labor-notice-card p { font-size: 0.8rem; line-height: 1.45; }
 .labor-cat-card li { font-size: 0.82rem; padding: 2px 0; }
-
-.labor-identity-box {
-  background: #f0f7f6;
-  border-radius: 8px;
-  padding: 7px 4px 8px;
-  margin: 0 0 0.65rem 0;
-  color: #163c3a;
-  font-size: 12.5px;
-  line-height: 1.55;
-  text-align: center;
-}
-.labor-identity-box .id-name,
-.labor-identity-box .id-no {
-  font-size: 13.5px;
-  font-weight: 600;
-}
-.labor-identity-box .id-cls {
-  font-size: 12px;
-  line-height: 1.45;
-  margin-top: 1px;
-}
-.labor-identity-box .id-url {
-  font-size: 11.5px;
-  margin-top: 2px;
-}
-.labor-identity-box .id-url a {
-  color: #1d6b6a !important;
-  text-decoration: none !important;
-}

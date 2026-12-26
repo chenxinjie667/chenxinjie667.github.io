@@ -14,12 +14,6 @@
         '<img class="avatar" src="/img/avatar.png" alt="翁敦楠的个人头像">' +
         '<div class="labor-author-name">翁敦楠</div>' +
         '<div class="labor-author-intro">劳动教育课程学习与观影纪实<br>在劳动中理解价值，在实践中记录成长</div>' +
-        '<div class="labor-identity-box">' +
-          '<div class="id-name">姓名：翁敦楠</div>' +
-          '<div class="id-no">学号：202615005297</div>' +
-          '<div class="id-cls">班级：数据科学与大数据技术<br>（专升本）1班</div>' +
-          '<div class="id-url"><a href="https://chenxinjie667.github.io/">chenxinjie667.github.io</a></div>' +
-        '</div>' +
         buildStatsHtml() +
       '</div>' +
       '<div class="labor-notice-card">' +
