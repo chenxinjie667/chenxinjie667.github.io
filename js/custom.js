@@ -24,6 +24,7 @@
 
   function initHome() {
     if (location.pathname !== '/' && location.pathname !== '/index.html') return;
+    document.body.classList.add('labor-home');
     var cards = document.querySelectorAll('.index-card');
     if (!cards.length) return;
     var board = document.getElementById('board');
@@ -65,11 +66,6 @@
   }
 
   function initPost() {
-    var h1 = document.getElementById('seo-header');
-    var title = h1 ? h1.textContent.trim() : '';
-    if (title.indexOf('Python 数据清洗实践记录') !== -1) {
-      document.body.classList.add('labor-wide-post');
-    }
     var rightCols = document.querySelectorAll('main .side-col');
     if (rightCols.length && !document.querySelector('.labor-side-author')) {
       var rc = rightCols[rightCols.length - 1];
@@ -77,6 +73,11 @@
       box.className = 'labor-side-author';
       box.innerHTML = '<img src="/img/avatar.png" alt="翁敦楠头像"><div class="nm">翁敦楠</div><div class="in">劳动教育课程学习与观影纪实</div>';
       rc.appendChild(box);
+      var notice = document.createElement('div');
+      notice.className = 'labor-notice-card';
+      notice.style.margin = '0.9rem 0.4rem 0 0.8rem';
+      notice.innerHTML = '<h6>公告</h6><p>记录劳动场景，思考技术与人的价值。</p>';
+      rc.appendChild(notice);
     }
     document.body.classList.add('labor-ready');
   }
